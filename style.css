@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(180deg, #7b0a0a, #b11212);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.card {
+  background: white;
+  width: 340px;
+  padding: 25px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+  animation: fadeIn 1s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+.year {
+  background: #b11212;
+  color: white;
+  display: inline-block;
+  padding: 6px 20px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+}
+
+.tree {
+  font-size: 60px;
+}
+
+h1 {
+  color: #b11212;
+  margin: 10px 0;
+}
+
+.subtitle {
+  color: #888;
+  font-style: italic;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 15px;
+  border: 1px solid #ddd;
+  margin-top: 15px;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  background: #b11212;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.icons {
+  margin-top: 15px;
+  font-size: 22px;
+}
+
+#error {
+  color: red;
+  margin-top: 10px;
+}
+
+.message {
+  color: #555;
+  line-height: 1.6;
+  min-height: 120px;
+}
+
+.journey {
+  background: linear-gradient(45deg, gold, orange);
+  color: #7b0a0a;
+  font-weight: bold;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: scale(0.9);}
+  to {opacity: 1; transform: scale(1);}
+}

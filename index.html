@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Christmas 2026 🎄</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- موسيقى -->
+<audio id="music" loop>
+  <source src="https://cdn.pixabay.com/audio/2022/12/21/audio_9eeb7f5c35.mp3" type="audio/mpeg">
+</audio>
+
+<!-- شاشة الباسورد -->
+<div class="card" id="loginCard">
+  <div class="year">2026</div>
+  <div class="tree">🎄</div>
+  <h1>Christmas</h1>
+  <p class="subtitle">enter password</p>
+
+  <input type="password" id="password" placeholder="••••••">
+  <button onclick="unlock()">🔓 unlock</button>
+
+  <div class="icons">☃️ 💖 🎅 🎁 🎄</div>
+  <p id="error"></p>
+</div>
+
+<!-- شاشة الرسالة -->
+<div class="card hidden" id="messageCard">
+  <h2>Fatima ❤️</h2>
+  <p class="message" id="typedText"></p>
+  <button class="journey">✨ start journey ✨</button>
+</div>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-snow@1.0.0/snow.min.js"></script>
+</body>
+</html>
